@@ -1,0 +1,7 @@
+- id: hclfmt
+  args: ['-w']
+  description: Uses hclfmt to format hcl files
+  entry: hclfmt
+  types: [file, text, hcl]
+  language: golang
+  name: HCL Format
